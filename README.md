@@ -27,7 +27,7 @@ Fournir une solution desktop pour gérer les catégories, produits, commandes, l
 1. Cloner le dépôt
 
 ```bash
-git clone <url-du-repo>
+git clone https://github.com/winklerstrauss8/Gestion-des-Restaurant.git
 cd GestionRestaurant
 ```
 
