@@ -22,29 +22,6 @@ Fournir une solution desktop pour gérer les catégories, produits, commandes, l
 - Apache Maven
 - Serveur de base de données compatible (MySQL, MariaDB, SQLite, etc.)
 
-##  Installation et exécution
-
-1. Cloner le dépôt
-
-```bash
-git clone https://github.com/winklerstrauss8/Gestion-des-Restaurant.git
-cd GestionRestaurant
-```
-
-2. Configurer la base de données
-
-- Modifier `src/main/java/projet/utils/DatabaseConfig.java` avec les paramètres de connexion
-- Exécuter `database.sql` pour créer les tables et insérer les jeux de données de base
-
-3. Compiler et exécuter
-
-```bash
-mvn clean package
-java -jar target/GestionRestaurant-1.0-SNAPSHOT.jar
-```
-
-> Si vous utilisez un IDE (IntelliJ/Eclipse/VsCode), exécuter `projet.Main`.
-
 ##  Fonctionnalités principales
 
 - Authentification sécurisée des utilisateurs
